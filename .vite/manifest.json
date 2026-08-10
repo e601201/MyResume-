@@ -1,6 +1,6 @@
 {
-  "_honox-island-Ce72A_rx.js": {
-    "file": "static/honox-island-Ce72A_rx.js",
+  "_honox-island-CS0RtSv4.js": {
+    "file": "static/honox-island-CS0RtSv4.js",
     "name": "honox-island",
     "imports": [
       "app/client.ts"
@@ -11,7 +11,7 @@
     "name": "index"
   },
   "app/client.ts": {
-    "file": "static/client-HHIshFDc.js",
+    "file": "static/client-iL3Fytm0.js",
     "name": "client",
     "src": "app/client.ts",
     "isEntry": true,
@@ -24,34 +24,34 @@
     ]
   },
   "app/islands/CollapsibleSection.tsx": {
-    "file": "static/CollapsibleSection-CUMQCS8i.js",
+    "file": "static/CollapsibleSection-BqMJVqmo.js",
     "name": "CollapsibleSection",
     "src": "app/islands/CollapsibleSection.tsx",
     "isDynamicEntry": true,
     "imports": [
       "app/client.ts",
-      "_honox-island-Ce72A_rx.js",
+      "_honox-island-CS0RtSv4.js",
       "_index-AjTEzyjf.js"
     ]
   },
   "app/islands/DownloadSection.tsx": {
-    "file": "static/DownloadSection-xPBt3tN-.js",
+    "file": "static/DownloadSection-BohdqRR_.js",
     "name": "DownloadSection",
     "src": "app/islands/DownloadSection.tsx",
     "isDynamicEntry": true,
     "imports": [
       "app/client.ts",
-      "_honox-island-Ce72A_rx.js"
+      "_honox-island-CS0RtSv4.js"
     ]
   },
   "app/islands/SectionGroup.tsx": {
-    "file": "static/SectionGroup-IbXn5Bg2.js",
+    "file": "static/SectionGroup-CkJk1ots.js",
     "name": "SectionGroup",
     "src": "app/islands/SectionGroup.tsx",
     "isDynamicEntry": true,
     "imports": [
       "app/client.ts",
-      "_honox-island-Ce72A_rx.js",
+      "_honox-island-CS0RtSv4.js",
       "_index-AjTEzyjf.js"
     ]
   },
@@ -61,7 +61,7 @@
     "isEntry": true
   },
   "node_modules/honox/dist/client/runtime.js": {
-    "file": "static/runtime-CywsIHsv.js",
+    "file": "static/runtime-CXkQsx-D.js",
     "name": "runtime",
     "src": "node_modules/honox/dist/client/runtime.js",
     "isDynamicEntry": true,
