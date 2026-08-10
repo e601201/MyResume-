@@ -1,24 +1,21 @@
-**注意事項(使用前に必ずお読みください)**
-> 本ページは[tsukuboshi/honox-resume-template](https://github.com/tsukuboshi/honox-resume-template)というテンプレートリポジトリを用いてデプロイした職務経歴書テンプレートのサンプルになります。該当リポジトリから"Use this template"で新規のリポジトリを作成したのち、ご自身の経歴に合わせて"public/README.md"を編集しコミットする事で内容を更新してください。なお「アカウント」及び「業務外活動」にはリポジトリ作成者であるつくぼしのリンク先URLを例として載せているため、実際に使用する際はご自身のアカウントのリンク先に置き換えてください。  
-
 ## 基本情報
 
 ### プロフィール
 
 |項目|値|
 |---|---|
-|ハンドルネーム|[あなたのハンドルネーム]|
-|最終学歴|[あなたの最終学歴]|
+|ハンドルネーム|[e601201]|
+|最終学歴|[和歌山大学]|
 |経験職種|[あなたの経験職種]|
 
 ### アカウント
 
-- [Zenn](https://zenn.dev/tsukuboshi)
-- [Qiita](https://qiita.com/kuraboshi)
-- [Github](https://github.com/tsukuboshi)
-- [SpeakerDeck](https://speakerdeck.com/tsukuboshi)
-- [Docswell](https://www.docswell.com/user/tsukuboshi)
-- [X](https://x.com/tsukuboshi0755)
+- [Zenn](https://zenn.dev/e601201)
+- [Qiita](https://qiita.com/nagaemon)
+- [Github](https://github.com/e601201)
+- [SpeakerDeck](https://speakerdeck.com/e601201)
+- [Docswell](https://www.docswell.com/user/e601201)
+- [X](https://x.com/nagaemon1111)
 
 ## 業務スキル
 
@@ -121,32 +118,14 @@
 
 以下では投稿したブログの内、主要なものを記載します。  
 
-#### Zenn埋め込みの例
+#### Zenn
 
-- [Macの環境をdotfilesでセットアップしてみた改](https://zenn.dev/tsukuboshi/articles/6e82aef942d9af)
+- [Supabase Realtimeで作るリアルタイムランキング](https://zenn.dev/e601201/articles/79ef55c56dc953)
 
-#### Qiita埋め込みの例
+#### Qiita
 
-- [【備忘録】Kubernetesの仕組みを整理する](https://qiita.com/kuraboshi/items/036ba1b5cf67cb8a6dcd)
+- [RailsとkeycloakでOIDC認証を試してみた](https://qiita.com/nagaemon/items/e1f4f7875fb1e4af5467)
 
 ### イベント登壇
 
-以下では登壇したイベントの内、主要な資料及び動画を記載します。
-
-#### Docswell埋め込みの例
-
-**資料**
-
-- [Amazon Bedrock GenUハンズオン座学資料 #1 GenU環境で生成AIを体験してみよう - Docswell](https://www.docswell.com/slide/ZXE8GN/embed)
-
-#### SpeakerDeck埋め込みの例
-
-**資料**
-
-- [AWSとGitHubを用いたパターン別CI/CD構成解説 - Speaker Deck](https://speakerdeck.com/player/13ed26fb607a41d598f64b0b899dd0da)
-
-#### Youtube埋め込みの例
-
-**動画**
-
-- [AWS基盤でのCI/CD構成を徹底解説！CodeシリーズとGitHubの使い分けも解消 - YouTube](https://www.youtube.com/embed/nJ-eEgfbjG8?si=CiEVatkJa5fNdYqC)
+なし
