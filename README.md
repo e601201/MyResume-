@@ -1,40 +1,59 @@
-**注意事項(使用前に必ずお読みください)**
-> 本ページは[tsukuboshi/honox-resume-template](https://github.com/tsukuboshi/honox-resume-template)というテンプレートリポジトリを用いてデプロイした職務経歴書テンプレートのサンプルになります。該当リポジトリから"Use this template"で新規のリポジトリを作成したのち、ご自身の経歴に合わせて"public/README.md"を編集しコミットする事で内容を更新してください。なお「アカウント」及び「業務外活動」にはリポジトリ作成者であるつくぼしのリンク先URLを例として載せているため、実際に使用する際はご自身のアカウントのリンク先に置き換えてください。  
-
 ## 基本情報
 
 ### プロフィール
 
 |項目|値|
 |---|---|
-|ハンドルネーム|[あなたのハンドルネーム]|
-|最終学歴|[あなたの最終学歴]|
-|経験職種|[あなたの経験職種]|
+|ハンドルネーム|e601201|
+|最終学歴|和歌山大学|
+|経験職種|Webエンジニア（フロントエンド／バックエンド）|
 
 ### アカウント
 
-- [Zenn](https://zenn.dev/tsukuboshi)
-- [Qiita](https://qiita.com/kuraboshi)
-- [Github](https://github.com/tsukuboshi)
-- [SpeakerDeck](https://speakerdeck.com/tsukuboshi)
-- [Docswell](https://www.docswell.com/user/tsukuboshi)
-- [X](https://x.com/tsukuboshi0755)
+- [Zenn](https://zenn.dev/e601201)
+- [Qiita](https://qiita.com/nagaemon)
+- [Github](https://github.com/e601201)
+- [SpeakerDeck](https://speakerdeck.com/e601201)
+- [Docswell](https://www.docswell.com/user/e601201)
+- [X](https://x.com/nagaemon1111)
 
 ## 業務スキル
 
-### [業務スタック①]
+### Webシステム開発
 
 ```txt
-[あなたのスキル概要を文章形式で記述してください]
+電子決済関連システム、ECシステム、業務支援システムなどのWebシステム開発において、フロントエンドからバックエンドまで幅広く経験。Golang、TypeScript、Vue.jsを中心に、Docker、Kubernetes、GCP環境での開発・保守運用を担当し、安定したシステム運用に貢献。
+```
+
+### 品質管理・チーム支援
+
+```txt
+開発業務だけでなく、品質管理や技術調査、既存システム改善にも従事。チーム内ではテックリード的な立場として、PM・PLと連携しながら、技術面のフォローや課題解決支援、メンバー支援や開発推進、技術的な整理を担当。新しい技術についても主体的に学習・キャッチアップしながらチームへ貢献。
 ```
 
 ## 技術スキル
 
 実業務で使用した技術のみ列挙します。
 
-### [技術スタック①]
+### プログラミング言語
 
-`[使用したことのある技術スタックを列挙してください]`
+`Go` `TypeScript` `JavaScript` `Java` `Ruby` `C`
+
+### フレームワーク・CMS
+
+`Vue.js` `Angular` `Ruby on Rails` `Apache Cordova` `WordPress`
+
+### データベース
+
+`MySQL`
+
+### インフラ・クラウド
+
+`GCP` `Docker` `Kubernetes` `Helm` `ArgoCD` `Apache` `AWS CloudFormation`
+
+### ツール・その他
+
+`Git` `Redash` `Jira` `Confluence` `Figma`
 
 ## 保有称号
 
@@ -42,69 +61,145 @@
 
 |資格名|取得日|
 |---|---|
-|[資格名①]|[取得日]|
-|[資格名②]|[取得日]|
+|基本情報技術者試験|2024年|
+|応用情報技術者試験|2026年|
 
 ## 経歴
 
-### [会社名①]（YYYY/MM - YYYY/MM）
+### 株式会社Vitalize（2021/01 - 2026/05）
 
 ```txt
-[業務内容のサマリーを記述してください]
+正社員として、電子決済関連システムやECシステム、業務支援システムなどのWebシステム開発に従事。フロントエンドからバックエンドまで幅広く担当し、開発だけでなく品質管理や技術調査、既存システム改善にも携わる。チーム内ではテックリード的な立場として、技術面のフォローや課題解決支援を実施。
 ```
 
 以下では参画したプロジェクトの内、主要なもののみを記載します。
 
-#### [プロジェクト名] （YYYY/MM - YYYY/MM)
+#### 電子決済の端末管理システム・画面の開発（2024/12 - 2026/05）
 
 **概要**
 
-[プロジェクト概要を記述してください]
+電子決済の端末管理システムの画面開発を担当。GCPやKubernetesを活用したクラウドネイティブな環境での開発に従事。（役割：メンバー／チーム規模：1-10人）
 
 **担当**
 
-1. [担当フェーズ1]
-2. [担当フェーズ2]
-3. [担当フェーズ3]
+1. 開発
+2. テスト
+3. 保守・運用
 
 **業務内容**
 
-1. [業務内容1]
-2. [業務内容2]
-3. [業務内容3]
+1. 電子決済の端末管理システムにおける画面の開発
+2. システムのテストおよび保守・運用
+3. GCP・Kubernetesを活用したクラウドネイティブ環境での開発
 
 **使用技術**
 
-- [使用技術カテゴリ1]：`[技術名1]` `[技術名2]`
-- [使用技術カテゴリ2]： `[技術名1]`
+- 言語：`Go` `TypeScript` `C`
+- フレームワーク：`Vue.js`
+- データベース：`MySQL`
+- インフラ：`GCP` `Docker` `Kubernetes` `Helm` `ArgoCD`
+- ツール：`Git` `Redash` `Jira` `Confluence`
 
-### [会社名②]（YYYY/MM - YYYY/MM)
-
-```txt
-[業務内容のサマリーを記述してください]
-```
-
-以下では参画したプロジェクトの内、主要なもののみを記載します。
-
-#### [プロジェクト名] (YYYY/MM - YYYY/MM)
+#### 電子決済における加盟店向け決済プラットフォームの共同化サービス開発（2024/06 - 2024/11）
 
 **概要**
 
-[プロジェクト概要を記述してください]
+電子決済における加盟店向け決済プラットフォームの共同化サービス開発に従事。GolangとGCPを中心とした技術スタックで開発を推進。（役割：メンバー／チーム規模：1-10人）
 
 **担当**
 
-1. [担当フェーズ1]
-2. [担当フェーズ2]
+1. 開発
+2. テスト
+3. 保守・運用
 
 **業務内容**
 
-1. [業務内容1]
-2. [業務内容2]
+1. 加盟店向け決済プラットフォームの共同化サービスの開発
+2. システムのテストおよび保守・運用
+3. Golang・GCPを中心とした技術スタックでの開発推進
 
 **使用技術**
 
-- [使用技術カテゴリ]： `[技術名1]` `[技術名2]` `[技術名3]`
+- 言語：`Go` `C`
+- データベース：`MySQL`
+- インフラ：`GCP` `Docker` `Kubernetes` `Helm`
+- ツール：`Git` `Redash` `Jira` `Confluence`
+
+#### 某大学のリカレント学習プログラム向けオンライン学習サービス開発（2023/06 - 2024/05）
+
+**概要**
+
+某大学のリカレント学習プログラム向けオンライン学習サービスの開発を担当。Ruby on RailsとWordPressを活用したWebサービス開発に従事。（役割：メンバー／チーム規模：1-10人）
+
+**担当**
+
+1. 開発
+2. テスト
+3. 保守・運用
+4. 品質管理
+
+**業務内容**
+
+1. オンライン学習サービスの機能開発
+2. システムのテストおよび保守・運用
+3. サービスの品質管理
+
+**使用技術**
+
+- 言語：`Ruby` `JavaScript`
+- フレームワーク・CMS：`Ruby on Rails` `WordPress`
+- インフラ：`AWS CloudFormation`
+- ツール：`Git` `Figma`
+
+#### 通信キャリア向け店頭接客・販売支援システムの改修／保守／リプレイス（2023/01 - 2023/05）
+
+**概要**
+
+通信キャリア向け店頭接客・販売支援システムの改修、保守、リプレイス業務を担当。JavaとVue.jsを活用したフロントエンド・バックエンド開発を行い、システムの安定運用に貢献。（役割：メンバー／チーム規模：1-10人）
+
+**担当**
+
+1. 開発（改修・リプレイス）
+2. 保守・運用
+
+**業務内容**
+
+1. 既存システムの改修およびリプレイス対応
+2. システムの保守業務
+3. JavaとVue.jsによるフロントエンド・バックエンド開発
+
+**使用技術**
+
+- 言語：`Java` `JavaScript`
+- フレームワーク：`Vue.js`
+- データベース：`MySQL`
+- ツール：`Git`
+
+#### マルチテナントECシステムのフルスタック開発（2021/01 - 2022/12）
+
+**概要**
+
+マルチテナントECシステムのフルスタック開発を担当。JavaとTypeScriptを中心とした技術スタックで、AngularとApache Cordovaを活用したWebアプリケーション・モバイルアプリケーション開発に従事。（役割：メンバー／チーム規模：1-10人）
+
+**担当**
+
+1. フロントエンド開発
+2. バックエンド開発
+3. モバイルアプリケーション開発
+
+**業務内容**
+
+1. マルチテナントECシステムのWebアプリケーション開発
+2. Apache Cordovaを活用したモバイルアプリケーション開発
+3. Java・TypeScriptによるフルスタック開発
+
+**使用技術**
+
+- 言語：`Java` `TypeScript`
+- フレームワーク：`Angular` `Apache Cordova`
+- データベース：`MySQL`
+- ミドルウェア：`Apache`
+- ツール：`Git`
 
 ## 業務外活動
 
@@ -114,39 +209,22 @@
 
 |リポジトリ名|言語|概要|
 |---|---|---|
-|[dotfiles](https://github.com/tsukuboshi/dotfiles)|`Bash`|自身の PC セットアップ用の dotfiles|
-|[sam-notify-aws-billing](https://github.com/tsukuboshi/sam-notify-aws-billing)|`SAM` `Python`|AWS 利用料金を通知するサーバレスシステムコード|
+|[jomo-karuta-typing-rails-app](https://github.com/e601201/jomo-karuta-typing-rails-app)|`Rails` `React`|上毛カルタのタイピングゲーム|
+|[table_order_app](https://github.com/e601201/table_order_app)|`Rails` `React`|個人飲食店用のテーブルおよび、モバイルオーダーアプリ|
+|[3DLibrary](https://github.com/e601201/3DLibrary)|`Go` `Python` `React`|Blender用のアセットライブラリ兼ビューワー|
 
 ### ブログ投稿
 
 以下では投稿したブログの内、主要なものを記載します。  
 
-#### Zenn埋め込みの例
+#### Zenn
 
-- [Macの環境をdotfilesでセットアップしてみた改](https://zenn.dev/tsukuboshi/articles/6e82aef942d9af)
+- [Supabase Realtimeで作るリアルタイムランキング](https://zenn.dev/e601201/articles/79ef55c56dc953)
 
-#### Qiita埋め込みの例
+#### Qiita
 
-- [【備忘録】Kubernetesの仕組みを整理する](https://qiita.com/kuraboshi/items/036ba1b5cf67cb8a6dcd)
+- [RailsとkeycloakでOIDC認証を試してみた](https://qiita.com/nagaemon/items/e1f4f7875fb1e4af5467)
 
 ### イベント登壇
 
-以下では登壇したイベントの内、主要な資料及び動画を記載します。
-
-#### Docswell埋め込みの例
-
-**資料**
-
-- [Amazon Bedrock GenUハンズオン座学資料 #1 GenU環境で生成AIを体験してみよう - Docswell](https://www.docswell.com/slide/ZXE8GN/embed)
-
-#### SpeakerDeck埋め込みの例
-
-**資料**
-
-- [AWSとGitHubを用いたパターン別CI/CD構成解説 - Speaker Deck](https://speakerdeck.com/player/13ed26fb607a41d598f64b0b899dd0da)
-
-#### Youtube埋め込みの例
-
-**動画**
-
-- [AWS基盤でのCI/CD構成を徹底解説！CodeシリーズとGitHubの使い分けも解消 - YouTube](https://www.youtube.com/embed/nJ-eEgfbjG8?si=CiEVatkJa5fNdYqC)
+なし
